@@ -1,7 +1,19 @@
 {
  "days": {
-  "2026-12-02": [],
   "2026-12-03": [],
+  "2026-12-04": [
+   {
+    "name": "YEKTA ECZANESİ",
+    "district": "Çankaya",
+    "address": "Prof. Dr. Ahmet Kışlalı Mahallesi 2864. Cadde No:40 Çankaya/ANKARA",
+    "phone": "03122412122",
+    "note": "Atabilge Sitesi Karşısı",
+    "lat": 39.869735750319,
+    "lng": 32.679685579832,
+    "reason": "not-in-ph-no-rule",
+    "candidates": []
+   }
+  ],
   "2026-12-05": [],
   "2026-12-06": [],
   "2026-12-07": [],
@@ -37,6 +49,7 @@
     "reason": "not-in-ph-no-rule",
     "candidates": []
    }
-  ]
+  ],
+  "2026-12-13": []
  }
 }
