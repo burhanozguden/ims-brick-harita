@@ -1,24 +1,7 @@
 {
  "days": {
-  "2026-12-07": [],
   "2026-12-08": [],
-  "2026-12-10": [
-   {
-    "name": "ERDEM ECZANESİ",
-    "district": "Polatlı",
-    "address": "Fatih Mah. Atatürk Cad. No:162/A Polatlı/ ANKARA",
-    "phone": "03126239797",
-    "note": "Polatlı Kaymakamlığı ilerisi",
-    "lat": 39.575609827105,
-    "lng": 32.125853777325,
-    "reason": "ambiguous",
-    "candidates": [
-     "ANK GUNEY ILCELER",
-     "ANK POLATLI -1",
-     "ANK POLATLI -2"
-    ]
-   }
-  ],
+  "2026-12-09": [],
   "2026-12-11": [],
   "2026-12-12": [
    {
@@ -37,6 +20,7 @@
   "2026-12-14": [],
   "2026-12-15": [],
   "2026-12-16": [],
-  "2026-12-17": []
+  "2026-12-17": [],
+  "2026-12-18": []
  }
 }
